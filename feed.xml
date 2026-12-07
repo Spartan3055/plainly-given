@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Plainly Given guides and tools</title>
+    <link>https://spartan3055.github.io/plainly-given/</link>
+    <description>Free guides and templates from Plainly Given for donation receipts, child care payment statements, and rent summaries.</description>
+    <language>en-us</language>
+    <atom:link href="https://spartan3055.github.io/plainly-given/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How to Write a Year-End Donation Receipt &amp; Church Contribution Statement (IRS Rules)</title>
+      <link>https://spartan3055.github.io/plainly-given/how-to-write-a-year-end-donation-receipt.html</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/plainly-given/how-to-write-a-year-end-donation-receipt.html</guid>
+      <description>What a donation receipt or church contribution statement must include under IRS Publication 1771: the $250 rule, deadlines, non-cash gifts, the $75 quid pro quo rule, and sample wording.</description>
+      <pubDate>Tue, 24 Nov 2026 12:00:00 -0800</pubDate>
+      <enclosure url="https://spartan3055.github.io/plainly-given/img/generator-cover.jpg" type="image/jpeg" length="54744"/>
+      <media:content url="https://spartan3055.github.io/plainly-given/img/generator-cover.jpg" medium="image" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Quid Pro Quo Contributions: The $75 Rule | Plainly Given</title>
+      <link>https://spartan3055.github.io/plainly-given/quid-pro-quo-contribution-disclosure.html</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/plainly-given/quid-pro-quo-contribution-disclosure.html</guid>
+      <description>The IRS $75 quid pro quo disclosure rule for fundraising dinners, galas and events: the two required elements, timing, exceptions and sample wording.</description>
+      <pubDate>Tue, 24 Nov 2026 12:00:00 -0800</pubDate>
+      <enclosure url="https://spartan3055.github.io/plainly-given/img/generator-cover.jpg" type="image/jpeg" length="54744"/>
+      <media:content url="https://spartan3055.github.io/plainly-given/img/generator-cover.jpg" medium="image" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Donation Acknowledgment Deadline &amp; $250 Rule | Plainly Given</title>
+      <link>https://spartan3055.github.io/plainly-given/donation-acknowledgment-deadline.html</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/plainly-given/donation-acknowledgment-deadline.html</guid>
+      <description>When must donors have the written acknowledgment for a $250+ gift? The IRS “earlier of” deadline, the Jan 31 practice, payroll gifts and late receipts.</description>
+      <pubDate>Tue, 24 Nov 2026 12:00:00 -0800</pubDate>
+      <enclosure url="https://spartan3055.github.io/plainly-given/img/generator-cover.jpg" type="image/jpeg" length="54744"/>
+      <media:content url="https://spartan3055.github.io/plainly-given/img/generator-cover.jpg" medium="image" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Free Year-End Donation Statement Template (Word + PDF) | Plainly Given</title>
+      <link>https://spartan3055.github.io/plainly-given/free-donation-statement-template.html</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/plainly-given/free-donation-statement-template.html</guid>
+      <description>Download a free year-end donation statement template for churches and nonprofits in Word and PDF, with the &#x27;no goods or services were provided&#x27; wording from IRS Pub. 1771.</description>
+      <pubDate>Wed, 18 Nov 2026 12:00:00 -0800</pubDate>
+      <enclosure url="https://spartan3055.github.io/plainly-given/img/free-template-cover.jpg" type="image/jpeg" length="45878"/>
+      <media:content url="https://spartan3055.github.io/plainly-given/img/free-template-cover.jpg" medium="image" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Daycare Tax Statement Template (Free) | Plainly Given</title>
+      <link>https://spartan3055.github.io/plainly-given/childcare-tax-statement.html</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/plainly-given/childcare-tax-statement.html</guid>
+      <description>Free child care year-end statement for parents (Word, PDF, fillable PDF): provider name, address, TIN and amounts paid for Form 2441. No sign-up.</description>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 -0800</pubDate>
+      <enclosure url="https://spartan3055.github.io/plainly-given/img/childcare-free-cover.jpg" type="image/jpeg" length="51550"/>
+      <media:content url="https://spartan3055.github.io/plainly-given/img/childcare-free-cover.jpg" medium="image" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Annual Rent Payment Summary Template (Free) | Plainly Given</title>
+      <link>https://spartan3055.github.io/plainly-given/rent-payment-summary.html</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/plainly-given/rent-payment-summary.html</guid>
+      <description>Free year-end rent payment summary for landlords (Word + PDF): rent received by month and total, with fees and deposits kept separate. No sign-up.</description>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 -0800</pubDate>
+      <enclosure url="https://spartan3055.github.io/plainly-given/img/rent-free-cover.jpg" type="image/jpeg" length="50997"/>
+      <media:content url="https://spartan3055.github.io/plainly-given/img/rent-free-cover.jpg" medium="image" type="image/jpeg"/>
+    </item>
+  </channel>
+</rss>
